@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Estilo Livre</title>
+</head>
+<body class="bg-secondary d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-warning">
+            <div class="container-fluid">
+                <div class="row align-items-center">
+                    <div class="col-4 col-md-5">
+                        <img src="./img/ESTILO LIVRE2.png" alt="ImagemEstiloLivre" class="img-fluid">
+                    </div>
+                    <div class="col-7 col-md-6 text-center">
+                        <h1 class="h4 m-0 fw-bold">Estilo Livre</h1>
+                    </div>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarScroll">
+                    <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                        <li class="nav-item">
+                            <a class="nav-link active text-bg-warning p-3" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-bg-warning p-3" href="#">Sobre nós</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-bg-warning p-3" href="#">Serviços</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-bg-warning p-3" href="#">Depoimentos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-bg-warning p-3" href="#">Contato</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Escreva algo..." aria-label="Search"/>
+                        <button class="btn btn-info" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        
+    </header>
+    
+    <main class="text-center">
+
+        <section class="py-5">
+            <div class="container">
+                <h1 class="text-light fw-bold fs-1">Home</h1>
+                <br>
+                <img src="./img/BANNER.png" alt="ImagemBanner" class="img-fluid">
+                <br>
+                <br>
+                <button class="btn btn-success" type="submit">Agendar</button>
+            </div>
+
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <h1 class="text-light fw-bold fs-1">Sobre nós</h1>
+                <br>
+                <p class="text-light">Somos uma barbearia com foco em atender a necessidade criativa dos clientes, fazemos com que o corte seja o que o cliente idealizou!</p>
+            </div>
+        </section>
+        
+        <section class="py-5">
+            <div class="container">
+                <h1 class="text-light fw-bold fs-1">Serviços</h1>
+                <br>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card" style="width: 18rem;">
+                            <img src="/img/cabelo.jpg" class="card-img-top-cabelo" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Cabelo</h5>
+                                <p class="card-text">Corte de cabelo completo, fazemos qualquer corte que o cliente desejar!</p>
+                                <a href="#" class="btn btn-success">Agendar serviço</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card" style="width: 18rem;">
+                            <img src="/img/barba.jpg" class="card-img-top-barba" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Barba</h5>
+                                <p class="card-text">Corte, aparece ou raspe a barba, mantendo ou trocando seu estilo completamente!</p>
+                                <a href="#" class="btn btn-success">Agendar serviço</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card" style="width: 18rem;">
+                            <img src="/img/sombrancelha.jpg" class="card-img-top-sombracelha" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Sombrancelha</h5>
+                                <p class="card-text">Temos também um cuidado especial com a sombranchelha de nossos clientes!</p>
+                                <a href="#" class="btn btn-success">Agendar serviço</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div> 
+            </div>
+        </section>
+
+        <section class="py-5">
+            <h1 class="text-light fw-bold fs-1">Depoimentos</h1>
+            <br>
+
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    <img src="/img/comentario01.png" class="d-block mx-auto" alt="PrimeiroComentario">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="/img/comentario02.png" class="d-block mx-auto" alt="SegundoComentario">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="/img/comentario03.png" class="d-block mx-auto" alt="TerceiroComentario">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+
+
+        <section class="py-5">
+            <h1 class="text-light fw-bold fs-1">Contato</h1>
+            <br>
+
+            <form>
+                <div class="form-floating mb-3">
+                    <input type="text" class="form-control" id="floatingInput" placeholder="name" required>
+                    <label for="floatingInput">Nome</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" required>
+                    <label for="floatingPassword">Email</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="number" class="form-control" id="floatingInput" placeholder="number" required>
+                    <label for="floatingInput">Número de celular</label>
+                </div>
+                <div class="form-floating">
+                    <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 100px"></textarea>
+                    <label for="floatingTextarea2">Mensagem</label>
+                </div>
+                <br>
+                <button class="btn btn-primary" type="submit">Enviar</button>
+            </form>
+        </section>
+        
+    </main>
+
+    <footer class="mt-auto bg-warning text-bg-warning text-center py-3">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Estilos Livre - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
